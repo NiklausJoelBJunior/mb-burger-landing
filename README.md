@@ -2,10 +2,10 @@
 
 A single-viewport, fully responsive restaurant landing page built with **plain HTML, CSS, and JavaScript** — no frameworks, no build step, no dependencies.
 
-**Live demo:** [add your GitHub Pages link here]
+**Live demo:** https://niklausjoelbjunior.github.io/mb-burger-landing/
 **Preview:**
 
-![M & B landing page preview](./preview.png)
+![M & B landing page preview](./Preview.png)
 
 ---
 
@@ -41,7 +41,7 @@ This project was built to demonstrate core front-end fundamentals without leanin
 No build step required.
 
 ```bash
-git clone https://github.com/<your-username>/mb-burger-landing.git
+git clone https://github.com/NiklausJoelBJunior/mb-burger-landing.git
 cd mb-burger-landing
 # open index.html directly, or serve it locally:
 python3 -m http.server 8000
